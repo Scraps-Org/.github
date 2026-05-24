@@ -1,6 +1,6 @@
 <div align="center">
 
-# Eoraha · Crisper
+# Scraps
 
 ### 사용자가 _직접 입력_ 할 필요 없는, 안전한 온디바이스 AI 데이터 금고
 
@@ -87,6 +87,6 @@ _파편화된 비정형 데이터_ → _이식 가능한 디지털 자아_
 
 <div align="center">
 
-_Built with care in Seoul · 어라하 / Crisper_
+_Built with care in Seoul · Scraps_
 
 </div>

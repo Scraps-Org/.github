@@ -1,11 +1,12 @@
 <!--
-PR 제목 형식:  <type>(<scope>): <summary> (ENG-XXX)
-예) feat(rag): 하이브리드 검색 도입 (ENG-204)
+PR 제목 형식:  <type>(<scope>): <summary> (SCR-N)
+예) feat(rag): 하이브리드 검색 도입 (SCR-204)
+SCR-N 은 Plane 시퀀스 — Plane UI 에 보이는 번호.
 -->
 
 ## 🎯 Why (왜 이 PR을 만들었는가)
 
-<!-- Linear 이슈와 동일한 맥락. 1~2문장으로 배경/문제 설명. -->
+<!-- Plane 항목과 동일한 맥락. 1~2문장으로 배경/문제 설명. -->
 
 
 
@@ -58,8 +59,15 @@ PR 제목 형식:  <type>(<scope>): <summary> (ENG-XXX)
 - [ ] Breaking Change가 있다면 마이그레이션 가이드 포함
 - [ ] CI 그린
 
-## 🔗 Linear
+## 🔗 Plane
 
-<!-- 머지 시 자동으로 Done 처리되려면 'Closes' 키워드 필수. 단순 참조는 'Refs'. -->
+<!--
+부모 항목은 'Closes', 단순 참조는 'Refs'.
 
-Closes ENG-XXX
+자동 Done 은 scraps-infra 에서만 된다 — plane-bridge 가 그 레포만 폴링하며,
+브랜치명과 PR 제목에 동일한 SCR-* 가 정확히 하나 있어야 항목을 잡는다.
+그 외 레포에서는 머지해도 Plane 은 아무 일도 하지 않으니, 머지 후
+plane-ops issue-state 로 직접 Done 처리하고 changed 를 확인할 것.
+-->
+
+Closes SCR-N
